@@ -1,4 +1,4 @@
-<h1 align="center">Vincent Okereke</h1>
+<h1 align="center">Okereke Vincent</h1>
 <h3 align="center">Senior Backend & Platform Engineer · Distributed Systems</h3>
 
 <p align="center">
@@ -30,11 +30,11 @@
 Control-plane-driven job scheduling system with explicit state machines, leasing semantics, and deterministic recovery.  
 → https://github.com/vin-jex/job-orchestrator
 
-**InvyCore — Warehouse Management Platform**  
+**InvyCore - Warehouse Management Platform**  
 Transaction-safe, multi-tenant inventory system with audit trails and workflow-driven stock movement.  
 → https://invycore.vinjexx.com
 
-**VinJexx — Personal Platform & Control Panel**  
+**VinJexx - Personal Platform & Control Panel**  
 Server-driven system with authenticated admin control plane and real-time updates without redeploys.  
 → https://www.vinjexx.com
 
@@ -52,7 +52,7 @@ Server-driven system with authenticated admin control plane and real-time update
 
 ## Certifications
 
-- AWS Certified Solutions Architect – Associate  
+- AWS Certified Solutions Architect - Associate  
 - Certified Kubernetes Administrator (CKA)
 
 ---
