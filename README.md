@@ -27,7 +27,7 @@
 ## Selected Engineering Work
 
 **Distributed Job Orchestrator (Go)**  
-Control-plane–driven job scheduling system with explicit state machines, leasing semantics, and deterministic recovery.  
+Control-plane-driven job scheduling system with explicit state machines, leasing semantics, and deterministic recovery.  
 → https://github.com/vin-jex/job-orchestrator
 
 **InvyCore — Warehouse Management Platform**  
